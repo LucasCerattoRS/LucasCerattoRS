@@ -2,6 +2,8 @@
 
 *Local-first software, IA on-device, e a lógica do faça-você-mesmo aplicada a tudo.*
 
+🔗 **Todos os meus links:** [lucascerattors.github.io](https://lucascerattors.github.io)
+
 Desenvolvedor autodidata do interior do Rio Grande do Sul 🇧🇷. Construo software
 que **roda inteiro na sua máquina**: apps offline-first, IA local em hardware que
 a maioria das pessoas nem sabe que tem, e material de estudo que explica o código
@@ -42,7 +44,7 @@ algo funciona por baixo e construir eu mesmo a confiar de olhos fechados.
 - [**Finan**](https://github.com/LucasCerattoRS/finan): gestor de finanças pessoais offline e portátil (Electron) + 37 documentos que explicam o código linha a linha
 - [**Sistema RH (estudo)**](https://github.com/LucasCerattoRS/Sistema_RH-Estudo-Publico): Node.js, Express e SQLite explicados do zero, com glossário A–Z
 - [**The Farmer Was Replaced Lab**](https://github.com/LucasCerattoRS/the-farmer-was-replaced-lab): guias e 42 scripts comentados pra estudar automação dentro do jogo
-- [**Links**](https://github.com/LucasCerattoRS/links): modelo de "link na bio" em Astro com efeito de vidro, hospedado de graça no Cloudflare Pages; é só editar um arquivo (`src/links.ts`) e reaproveitar
+- [**Link na bio**](https://lucascerattors.github.io) ([código](https://github.com/LucasCerattoRS/LucasCerattoRS.github.io)): minha página de links, com visual de prancha técnica, em HTML, CSS e JS puros, sem rastreador, no GitHub Pages
 - [**AI Coop**](https://github.com/LucasCerattoRS/ai-coop): o protocolo de cooperação entre agentes citado acima
 
 ### 🎓 Onde estudo
